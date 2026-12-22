@@ -4,52 +4,79 @@ icon: glide
 
 # Implementation Guidelines
 
-Planning does not stop at selecting solutions: effective climate adaptation requires robust implementation, long-term management, and institutional embedding of Nature-based Solutions (NbS) and Blue-Green Infrastructure (BGI). This page summarises practical considerations for moving from assessment results to implementation, with emphasis on co-creation, policy integration, financing, maintenance, and monitoring.
+Selecting solutions is not the end of planning. Effective adaptation also needs sound implementation, long-term management and institutional embedding of Nature-based Solutions (NbS) and Blue-Green Infrastructure (BGI). This page summarises how to move from assessment results to implementation, with a focus on co-creation, policy integration, financing, maintenance and monitoring.
 
-For practice-oriented guidance on participation and co-design, and for framing multi-benefit implementation pathways, see the [ARCADIA Operational Guidance (iPDF)](https://drive.google.com/file/d/1NtPiAlVy2yJ5rq3ipQMgVqGU4kol9DBe/view?usp=drive_link), in particular the sections Engage the public, Assess and value benefits, Determine costs of measures and Approach spatial planning.
+![](.gitbook/assets/implementation-guidelines_image1.png)
 
-Optional external examples include [IB-Green resources](https://ib-green.nweurope.eu) and [UNU guidance and resources](https://unu.edu).
+### Operational Guidance: ARCADIA Guide of Guidance
 
-Across ARCADIA, the CRA tutorials support decision-making by comparing a baseline (business-as-usual) configuration against an NbS/BGI scenario. This makes the expected risk-reduction performance and co-benefits explicit and helps translate technical evidence into prioritisation, design choices, and investment justification.
+<div align="left"><figure><img src=".gitbook/assets/implementation-guidelines_image2.png" alt="" width="107"><figcaption></figcaption></figure></div>
 
-Key implementation considerations include:
+The main implementation reference in ARCADIA is the **Guide of** Guidance, an interactive operational resource for NbS and BGI. It works as a practical “guide to the guidelines”: it helps practitioners find implementation guidance by project need and climate hazard, without prescribing a single method.
+
+Access the [ARCADIA Guide of Guidance](https://www.arcadia-adaptation.eu/index.php/guide-of-guidance/) on the project portal.
+
+The Guide of Guidance draws on a wider screening of implementation resources carried out in ARCADIA.
+
+### Explore the full Guidelines Inventory
+
+The **ARCADIA Guidelines Inventory** contains over one hundred selected guidance documents and tools identified in the project. The **Guide of Guidance** presents a curated selection; the full inventory gives access to the whole collection reviewed.
+
+The inventory can be explored by **climate hazard, project phase and** implementation need. Each entry has a short description, case-study locations, source links and practical examples. Needs include site assessment, NbS/BGI selection and design, impact and benefit assessment, valuation, costs, policy mainstreaming, spatial planning, management and maintenance, public awareness and co-creation, and monitoring, evaluation and learning.
+
+The full inventory is available in two formats:
+
+📊 [**View the complete Guidelines Inventory – Google Spreadsheet**](https://docs.google.com/spreadsheets/d/1MLdZ1GwGYsLs6ywJsgA0akhci-FDNQKaWpL6dHxKW2g/edit?usp=sharing)\
+Access the original, unfiltered dataset containing the full collection of guidelines and associated information.
+
+🌐 [**Explore the Guidelines Inventory – Interactive Web App**](https://script.google.com/macros/s/AKfycbxa-F_k-0s4xeYgy77l0hfTaIkDWCyKTbBndIbq7jkRx_oK6uoFjA6nk7n-4TZCo-cD/exec)\
+Browse, filter and query the guidelines through the interactive ARCADIA Guidelines Explorer.
+
+### Using the guidance with the Toolkit
+
+Use the guidance together with the evidence from the ARCADIA workflows and tutorials. Baseline (business-as-usual) vs NbS/BGI comparisons are the technical basis for moving from risk assessment to prioritisation, design, implementation and monitoring.
+
+Key implementation considerations:
 
 * Stakeholder co-creation and buy-in (inclusive processes, clear roles, and risk ownership).
 * Policy and planning integration (mainstreaming measures into statutory plans, sectoral strategies, and permitting workflows).
-* Financing and resourcing (blending funding streams and making co-benefits visible for wider eligibility).
+* Financing and resourcing (making costs, benefits and co-benefits visible for implementation and wider funding eligibility).
 * Phased implementation and pilots (start small, learn, and scale through adaptive management).
 * Maintenance and governance (define responsibilities, budgets, and skills for long-term operation).
-* Monitoring and evaluation (select indicators early, track performance, and update the assessment over time).
+* Monitoring, evaluation and learning (select indicators early, track performance, and update decisions over time).
 
-For examples on integrating NbS into transport and infrastructure planning, see [ICARUS](https://icarus.project.cedr.eu). For broader scientific background on hybrid strategies and the role of NbS in diversified adaptation portfolios, see [peer-reviewed syntheses](https://www.sciencedirect.com).
+### From assessment to decision-making
 
-## CLIMAAX CRA Handbook (interoperable reference)
+Tutorial outputs can be reused as decision-support components where hazard drivers, land use and data availability are comparable. Examples of how baseline vs NbS/BGI comparisons support implementation:
 
-> ![](.gitbook/assets/ctb-implementationguidelines_image1.png)
->
-> ARCADIA operational workflows align with broader European CRA practice. The **CLIMAAX CRA Handbook** can be used as an interoperable methodological reference, from scoping and workflow selection to risk analysis, uncertainty awareness, and monitoring.
->
-> Key entry points in the CLIMAAX Handbook: [Framework](https://handbook.climaax.eu/CRA_steps/framework.html); [Before you start](https://handbook.climaax.eu/CRA_steps/beforeyoustart/beforeyoustart.html) ([Principles](https://handbook.climaax.eu/CRA_steps/beforeyoustart/principles.html), [Technical choices](https://handbook.climaax.eu/CRA_steps/beforeyoustart/technical_choices.html), [Participatory processes](https://handbook.climaax.eu/CRA_steps/beforeyoustart/participatory_processes.html)); [Scoping](https://handbook.climaax.eu/CRA_steps/scoping/scoping.html); [Risk exploration](https://handbook.climaax.eu/CRA_steps/exploration/risk_exploration.html); [Risk analysis](https://handbook.climaax.eu/CRA_steps/analysis/risk_analysis.html) ([Risk workflows](https://handbook.climaax.eu/CRA_steps/analysis/workflows.html) and [uncertainty considerations](https://handbook.climaax.eu/CRA_steps/analysis/hazard_data.html)); [Key risks](https://handbook.climaax.eu/CRA_steps/key_risks/key_risks_assessment.html); [Monitoring and evaluation](https://handbook.climaax.eu/CRA_steps/monitoring/monitoring.html); [Climate scenarios notebook](https://handbook.climaax.eu/notebooks/CLIMATE_SCENARIOS/workflow.html); [Climate Risk Management (CRM)](https://handbook.climaax.eu/CRA_steps/CRM.html).
+**Emilia-Romagna, Lab 3** (runoff, water quality and irrigation demand): comparing the baseline with a Controlled Infiltration Strips scenario shows changes in runoff peaks, base-flow, infiltration and sediment and nutrient loads at catchment scale, and in irrigation demand at the forest nursery. These indicators help to locate infiltration measures at the agricultural–woodland interface and to feed them into Water Protection Plans and Rural Development Programmes.
 
-## From assessment to decision-making
+**Lower Austria, Amstetten (urban heat stress)**: city-wide counts of hot days and tropical nights under current and future warming levels identify where heat hazard concentrates, while city-centre comparisons of thermal comfort (PET) for tree loss and for street-canopy, façade and roof greening quantify the effect of interventions. Together they support the prioritisation of greening and the protection of existing trees in planning and design choices.
 
-> Beyond the pilot contexts, tutorial outputs can be re-used as transferable decision-support components in areas with comparable hazard drivers, land use patterns, and data availability. The following examples illustrate how baseline vs NbS/BGI comparisons translate into planning and implementation questions.
->
-> ![](.gitbook/assets/ctb-implementationguidelines_image2.png)
->
-> **Emilia-Romagna (Lab 3 — drought / water regulation):** Use the baseline vs NbS scenario comparison to quantify changes in water balance components and irrigation-relevant performance metrics. This supports prioritising interventions in sub-areas where retention and infiltration gains are highest and helps justify integration into water management and rural development programmes.
->
-> **Lower Austria (Lab 3 — urban heat stress):** Translate heat-stress indicators into spatial prioritisation for depaving, shading, and greening measures. Outputs can inform zoning of intervention areas and support selection of design options aligned with local constraints and co-benefits.
->
-> **Skåne, Helsingborg (Lab 2 — flooding and BGI planning):** Combine flood-related outputs with BGI planning layers to identify priority corridors and multifunctional locations for retention and conveyance. This supports spatial planning, permitting discussions, and staged implementation plans.
+**Skåne, Malmö (urban heat stress)**: a land-cover-based heat index compares the paved Ferry Terminal apron with the urban forest planted in 2025. The before–after maps show where sealed surfaces drive heat exposure and how converting paving to trees changes it, supporting redevelopment and design choices for Nyhamnen.
 
+### Beyond implementation: three complementary dimensions
 
+Implementation choices should also be read through three complementary dimensions. They add no mandatory steps to the core workflow, but broaden the interpretation of NbS/BGI performance and support more robust design and decisions:
 
-## Operational Guidance: ARCADIA interactive PDF (iPDF)
+**NbS co-benefits:** identify and, where appropriate, assess the wider environmental, social and economic benefits of the intervention.
 
-> To complement the tutorials, the project developed **an interactive PDF (iPDF)** designed as a practical “**guide to the guidelines**” for NbS and BGI. The iPDF curates implementation-oriented resources and allows navigation by project needs and by climate hazard, supporting practitioners in finding relevant guidance without aiming to be exhaustive.
->
-> See: [ARCADIA Operational Guidance (iPDF)](https://www.arcadia-adaptation.eu/index.php/guide-of-guidance/)
->
-> For the broader “Guidelines on NbS and BGI” reference set, use the iPDF as the main entry point (See iPDF).
+**Potential disservices:** consider adverse effects, trade-offs, maintenance burdens or unintended consequences.
 
+**Multiple-hazard interactions:** consider how measures perform where hazards interact, compound or cascade, and whether addressing one hazard changes exposure or vulnerability to another.
+
+The next section develops each dimension in a dedicated page: NbS co-benefits, **Potential disservices** and **Multiple-hazard** interactions.
+
+### Further external references
+
+<div align="left"><figure><img src=".gitbook/assets/implementation-guidelines_image3.png" alt="" width="116"><figcaption></figcaption></figure></div>
+
+**CLIMAAX Climate Risk Assessment (CRA) Handbook.** The [CLIMAAX CRA Handbook](https://handbook.climaax.eu/CRA_steps/framework.html) is an interoperable European reference that can complement ARCADIA on CRA scoping, workflow selection, risk analysis, uncertainty and monitoring. Here it is a supporting resource, not the main implementation framework.
+
+<div align="left"><figure><img src=".gitbook/assets/implementation-guidelines_image4.png" alt="" width="171"><figcaption></figcaption></figure></div>
+
+**NetworkNature.** For more European NbS knowledge, evidence and implementation resources, see the [NetworkNature Handbook for evaluating the impact of Nature-based Solutions](https://networknature.eu/progireg/resource/handbook-evaluating-impact-nature-based-solutions) and related NetworkNature resources.
+
+Optional further external examples include [IB-Green resources](https://ib-green.nweurope.eu) and [UNU guidance and resources](https://unu.edu).
+
+These external resources complement, but do not replace, the [ARCADIA Guide of Guidance](https://www.arcadia-adaptation.eu/index.php/guide-of-guidance/) as the primary operational reference for this Toolkit.

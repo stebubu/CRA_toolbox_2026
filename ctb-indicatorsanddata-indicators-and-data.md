@@ -4,51 +4,56 @@ icon: panel-fire
 
 # Indicators and Data
 
-Climate Risk Assessments (CRA) rely on a **transparent chain from datasets to indicators** and decision-relevant outputs. Within the ARCADIA Assessment Toolkit, indicators are used to operationalise the Hazard–Exposure–Vulnerability logic and to **compare a baseline (business-as-usual) scenario against an NbS/BGI scenario**. Tutorials provide the detailed, lab-specific data inputs and processing steps; the overview below focuses on indicator and data families that are replicable across regions, while keeping uncertainty and data limitations explicit.
+Climate Risk Assessment (CRA) needs a **transparent chain from datasets to indicators** and decision-relevant outputs. In the Toolkit, indicators make **the Hazard–Exposure–Vulnerability logic** operational and allow **a baseline and scenarios with nature-based solutions (NbS) and blue-green infrastructure (BGI)** to be compared. Instead of a fixed table across Co-innovation Labs, this page explains how the tutorials use indicators and how they connect to the project monitoring framework. The Data section then points to tutorial-level data documentation and the ARCADIA Data Catalogue.
 
-## Indicators
+### Indicators
 
-Across the tutorials, indicators are grouped into (i) risk and vulnerability indicators, capturing the hazard signal and the spatial distribution of exposed and vulnerable receptors, and (ii) NbS/BGI performance indicators, capturing the change in risk drivers and impacts between baseline and NbS/BGI scenarios.
+Indicators are the bridge between data, analysis and decisions. They turn the Hazard–Exposure–Vulnerability framework into measurable outputs, describe baseline conditions and, where relevant, quantify changes under an NbS/BGI scenario. There is no fixed project-wide list: indicator choices depend on the hazard, the spatial scale, the available evidence and the analytical approach of each Lab.
 
-### Risk and vulnerability indicators
+![](.gitbook/assets/indicators-and-data_image1.png)
 
-These indicators support screening, prioritisation and comparative assessment. Depending on the hazard, outputs may be expressed as maps (rasters/vectors), summary statistics over administrative or planning units, and scenario deltas.
+#### Indicator families in the CRA tutorials
 
-### NbS/BGI performance indicators
+Across the tutorials, indicators fall into a few recurring families:
 
-Performance indicators describe the effect of measures along the risk chain (hazard attenuation, exposure reduction, vulnerability reduction), typically expressed as differences between baseline and NbS/BGI scenarios. Co-benefits relevant to the tutorials include soil conservation and water-quality regulation.
+**Hazard and process indicators** describe the intensity, frequency or state of climate-related processes, e.g. precipitation extremes, flood extent and depth, heat, drought and water balance, erosion or slope stability.
 
-| **Indicator family**                    | **Definition (short)**                                                                             | **Typical output / unit**                                                       | **Relevant risk profiles**                  |
-| --------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------- |
-| Extreme precipitation / heavy rainfall  | Event intensity or frequency proxies used to characterise short-duration heavy rainfall.           | Rainfall threshold exceedances; return-period layers; mm, mm/day                | Heavy rainfall; Pluvial flooding            |
-| Flood hazard                            | Spatial characterisation of inundation potential under design events or scenario conditions.       | Flood extent; water depth/level; m; affected area km²                           | Flooding; Sea level rise (coastal flooding) |
-| Drought hazard and water stress         | Indices or model-based proxies of precipitation deficit, soil moisture deficit or water demand.    | Drought index values; soil moisture proxies; irrigation demand; (index), mm, m³ | Drought                                     |
-| Heat stress                             | Thermal exposure metrics for people and the built environment, including hotspot screening layers. | Temperature/thermal comfort metrics; heat days/tropical nights; °C; days        | Heat waves                                  |
-| Slope instability / landslide potential | Stability or susceptibility proxies responding to rainfall-driven soil water conditions.           | Stability/susceptibility layers; probability classes; (index) / classes         | Landslides                                  |
-| Exposure proxies                        | Spatial distribution of assets, population or land uses that can be affected by hazards.           | Land-use shares; asset layers; people/ha; m² of imperviousness                  | All profiles                                |
-| Vulnerability proxies                   | Sensitivity and coping capacity proxies for exposed receptors (where local data are limited).      | Composite scores; typology classes; (index) / classes                           | All profiles                                |
-| Runoff and water regulation             | Hydrological performance proxies relevant to retention/infiltration measures.                      | Runoff peaks/volumes; flow statistics; m³/s, mm, m³                             | Heavy rainfall; Flooding; Drought           |
-| Soil conservation                       | Erosion and sediment-related proxies supporting assessment of land-based measures.                 | Annual soil loss; sediment proxies; t/ha/yr                                     | Heavy rainfall; Drought; Other perils       |
-| Water-quality regulation                | Nutrient and pollutant transport proxies linked to runoff processes and mitigation measures.       | N/P load proxies; sediment-related proxies; kg, mg/L (where applicable)         | Flooding; Drought; Other perils             |
-| Cooling and comfort co-benefits         | Change in thermal exposure due to greening/shading measures.                                       | Δ temperature / comfort metric; °C                                              | Heat waves                                  |
+**Exposure, vulnerability and risk indicators** show where people, assets, land uses and ecosystems meet these processes, e.g. susceptibility classes, socio-economic sensitivity, adaptive-capacity proxies or composite risk scores.
 
-Table 1 - indicator families used across the CRA tutorials (high-level overview).
+**NbS/BGI performance indicators** capture the change between baseline and intervention, e.g. runoff or peak-flow attenuation, infiltration and storage, reduced soil loss, cooling or reduced exposure.
 
-## Data
+**Environmental and co-benefit indicators** cover functions such as water-quality regulation, sediment and nutrient retention, ecological connectivity and other ecosystem services. Depending on the workflow, an indicator can be an observed or modelled variable, a spatial layer, a time series, an index, a composite score or a scenario difference.
 
-Tutorials combine local datasets with a limited set of European open-data sources for harmonised processing and comparability. The table below lists only the European datasets explicitly referenced in the ARCADIA tutorials; local datasets and licensing details remain documented within each tutorial.
+This diversity is intentional: each CRA must be executable and locally meaningful, while following a common risk logic. Detailed definitions, calculation steps and outputs therefore stay in the tutorials, where they evolve with the workflows.
 
-| **Data category**                               | **Purpose in CRA / tutorials**                                                      | **European open-data sources referenced in tutorials**                                                                                                                                                                                                                                                                                                                       |
-| ----------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Climate forcing (reanalysis)                    | Baseline and historical climate signals for hazard characterisation and indices.    | [Copernicus ERA5-Land](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land); [ERA5 extreme precipitation indicators (Europe)](https://cds.climate.copernicus.eu/datasets/sis-ecde-climate-indicators?tab=overview)                                                                                                                                               |
-| Climate projections (regional)                  | Future hazard characterisation under scenarios; scenario comparisons.               | [Copernicus EURO-CORDEX](https://cds.climate.copernicus.eu/datasets/projections-cordex-domains-single-levels); [Hydrology-related climate impact indicators (bias-adjusted projections)](https://cds.climate.copernicus.eu/datasets/sis-hydrology-variables-derived-projections?tab=overview)                                                                                |
-| Topography / terrain                            | Derivation of drainage, flow paths and terrain-based susceptibility proxies.        | [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM)                                                                                                                                                                                                                             |
-| Land cover / land use / urban form              | Exposure mapping, imperviousness proxies, and spatial context for NbS/BGI planning. | [CORINE Land Cover (Copernicus)](https://land.copernicus.eu/pan-european/corine-land-cover); [Urban Atlas (Copernicus)](https://land.copernicus.eu/local/urban-atlas); [CLCplus Backbone (Copernicus)](https://land.copernicus.eu/en/products/clc-backbone); [High Resolution Layers (Tree Cover / Forests)](https://land.copernicus.eu/pan-european/high-resolution-layers) |
-| Hydrography / water bodies                      | River network context for flood screening and BGI connectivity planning.            | [EU-Hydro River Network Database](https://land.copernicus.eu/en/products/eu-hydro)                                                                                                                                                                                                                                                                                           |
-| Soils                                           | Soil parameterisation and erosion-related proxies.                                  | [European Soil Database v2.0 (ESDAC)](https://esdac.jrc.ec.europa.eu/content/european-soil-database-v20-vector-and-attribute-data)                                                                                                                                                                                                                                           |
-| Protected areas / ecological context            | Context layers for BGI/NbS planning and screening constraints/opportunities.        | [Natura 2000 (EEA)](https://www.eea.europa.eu/data-and-maps/data/natura-2000)                                                                                                                                                                                                                                                                                                |
-| Socio-economic exposure / vulnerability proxies | Context indicators for exposed sectors, demographics or land management patterns.   | [Eurostat GISCO](https://ec.europa.eu/eurostat/web/gisco)                                                                                                                                                                                                                                                                                                                    |
+#### From tutorial indicators to monitoring
 
-Table 2 - European open-data sources referenced in the CRA tutorials (by data category).
+Building on this inventory, ARCADIA is developing a more focused monitoring framework. Indicators are linked to the challenges identified in the [ARCADIA NbS Library](https://www.arcadia-adaptation.eu/index.php/nbs-library/), so that a priority subset can be selected instead of every Lab-specific indicator.
 
-The table above provides **a first, intentionally compact synthesis** of the European datasets referenced in the current tutorials. It is not meant to replace the tutorial-specific data documentation: as the Toolkit evolves, **a more structured repository and metadata scheme** (foreseen in follow-up activities) will enable more systematic referencing, traceability and reuse of datasets across regions.
+![](.gitbook/assets/indicators-and-data_image2.png)
+
+Once consolidated, indicator results are expected to feed the project’s web-based catalogue and visualisation tools, making NbS progress visible across regions.
+
+The two roles are complementary. Tutorial indicators show how each workflow quantifies hazard, exposure, vulnerability and NbS/BGI performance. The monitoring framework selects a smaller set suitable for cross-regional monitoring. As both are still evolving, this page does not reproduce a fixed indicator table that would quickly become outdated.
+
+### Data
+
+#### Data in the CRA tutorials
+
+The CRA tutorials are the main place to see how each Lab uses data. Inputs differ because Labs address different hazards, NbS/BGI measures, scales and models. Recurring data families include: climate observations, reanalysis and projections; high-resolution terrain and surface models (DTM/DEM/DSM, LiDAR); land cover, land use and soils; hydrological and coastal data (rainfall, discharge, flood, storm surge, sea level); drainage and other infrastructure; buildings and urban morphology; ecological, habitat and protected-area data; and exposure, vulnerability, socio-economic, cadastral, management or monitoring data. Water-quality, sediment and nutrient data appear where these processes are assessed.
+
+![](.gitbook/assets/indicators-and-data_image3.png)
+
+Each tutorial documents datasets by their role in the workflow: why the input is needed, the required spatial and temporal resolution, the main preparation steps and where it is used. Where possible, tutorials list local or national sources together with open European alternatives that help replication elsewhere. Tutorial documentation is therefore the reference for reproducing the workflow and the baseline vs NbS/BGI comparison.
+
+#### Structured access through the ARCADIA Data Catalogue
+
+The **ARCADIA Data Catalogue** is the project-wide access point for datasets, metadata and related resources. It is live and is being populated as regional data are consolidated. Built on CKAN, it is the project’s central repository for making data Findable, Accessible, Interoperable and Reusable (FAIR), and supports traceability and reuse within and beyond the consortium.
+
+![ARCADIA Data Catalogue: searchable dataset records with metadata and resources.](.gitbook/assets/indicators-and-data_image4.png)
+
+Each catalogue record describes a dataset with metadata such as purpose, spatial and temporal coverage, provider, update frequency, licence, formats and known limitations. Its Resources section gives access to the data or service: files, external links, previews, APIs or web services. Public records need no account and can be searched by topic, territory, indicator, provider or format, then filtered by tag, organisation, licence or theme.
+
+For an overview of the platform, see [**Introducing the ARCADIA Data Catalog**](https://www.arcadia-adaptation.eu/index.php/introducing-the-arcadia-data-catalog/)**.** The live catalogue is available at the [ARCADIA Data Catalogue](https://data.arcadia-adaptation.eu/). The [ARCADIA CKAN FAQ](https://drive.google.com/file/d/1y2js0mPDZwB-fjvG9ewo2n-CLBws922U/view) explains how to search, how a dataset differs from its resources, which metadata to check before reuse, and how to access downloads, links, previews, APIs or web services.
+
+Use tutorials and catalogue together: the tutorial explains data requirements and processing for a specific workflow; the catalogue offers metadata, discovery and access for datasets published across ARCADIA. This keeps the page free of static dataset tables and aligned with a living catalogue.
